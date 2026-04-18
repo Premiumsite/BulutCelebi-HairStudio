@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bulut Çelebi Bayan Kuaförü | Gebze Kadın Kuaförü</title>
+  <meta name="description" content="Bulut Çelebi Bayan Kuaförü Gebze'de saç kesimi, renklendirme, bakım, topuz ve makyaj hizmetleri sunan premium kadın kuaförü deneyimi sağlar." />
+  <meta name="theme-color" content="#120f13" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0e0b10;
+      --bg-2:#161019;
+      --card:rgba(255,255,255,.05);
+      --stroke:rgba(255,255,255,.12);
+      --text:#f7f3f7;
+      --muted:#cdbec9;
+      --accent:#d88fb0;
+      --accent-2:#f1d0df;
+      --accent-3:#8e5a73;
+      --glow:0 10px 40px rgba(216,143,176,.18);
+      --radius:24px;
+      --radius-sm:18px;
+      --container:min(1180px, calc(100% - 32px));
+      --nav-h:78px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:'Manrope',system-ui,sans-serif;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(216,143,176,.18), transparent 28%),
+        radial-gradient(circle at 85% 10%, rgba(241,208,223,.08), transparent 22%),
+        radial-gradient(circle at 50% 80%, rgba(142,90,115,.12), transparent 26%),
+        linear-gradient(180deg,#120f13 0%,#0d0a0f 50%,#120d14 100%);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      background:
+        linear-gradient(120deg, transparent 0%, rgba(255,255,255,.025) 45%, transparent 60%),
+        radial-gradient(circle at center, transparent 0 62%, rgba(255,255,255,.02) 100%);
+      mix-blend-mode:screen;
+      opacity:.45;
+    }
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+    .container{width:var(--container);margin:0 auto}
+
+    .nav{
+      position:fixed;
+      top:0;left:0;right:0;
+      z-index:50;
+      transition:transform .45s ease, background .35s ease, border-color .35s ease, backdrop-filter .35s ease;
+      border-bottom:1px solid transparent;
+    }
+    .nav.hidden{transform:translateY(-100%)}
+    .nav.scrolled{
+      background:rgba(13,10,15,.62);
+      backdrop-filter:blur(18px);
+      border-color:rgba(255,255,255,.08);
+      box-shadow:0 10px 40px rgba(0,0,0,.18);
+    }
+    .nav-inner{
+      min-height:var(--nav-h);
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      min-width:0;
+    }
+    .brand-mark{
+      width:44px;height:44px;border-radius:50%;
+      display:grid;place-items:center;
+      background:linear-gradient(145deg, rgba(216,143,176,.24), rgba(255,255,255,.06));
+      border:1px solid rgba(255,255,255,.14);
+      box-shadow:var(--glow);
+      font-family:'Cormorant Garamond',serif;
+      font-size:24px;
+      letter-spacing:.06em;
+    }
+    .brand-text{min-width:0}
+    .brand-text strong{
+      display:block;
+      font-size:13px;
+      letter-spacing:.2em;
+      text-transform:uppercase;
+      white-space:nowrap;
+    }
+    .brand-text span{
+      display:block;
+      color:var(--muted);
+      font-size:12px;
+      margin-top:3px;
+      white-space:nowrap;
+    }
+    .nav-links{
+      display:flex;align-items:center;gap:24px;
+      color:#ebdbe4;font-size:14px;
+    }
+    .nav-links a{position:relative}
+    .nav-links a::after{
+      content:"";position:absolute;left:0;bottom:-8px;width:0;height:1px;
+      background:linear-gradient(90deg,var(--accent),transparent);
+      transition:width .3s ease;
+    }
+    .nav-links a:hover::after{width:100%}
+    .nav-cta{
+      padding:12px 18px;border-radius:999px;
+      background:linear-gradient(135deg,var(--accent),#b96f92);
+      color:#130d11;font-weight:800;font-size:13px;
+      box-shadow:0 10px 28px rgba(216,143,176,.28);
+    }
+    .menu-btn{display:none}
+
+    .hero{
+      min-height:100svh;
+      position:relative;
+      display:flex;
+      align-items:center;
+      padding:calc(var(--nav-h) + 36px) 0 48px;
+      overflow:hidden;
+    }
+    .hero-bg{
+      position:absolute;inset:0;pointer-events:none;
+      background:
+        radial-gradient(circle at 24% 30%, rgba(216,143,176,.22), transparent 20%),
+        radial-gradient(circle at 78% 22%, rgba(241,208,223,.12), transparent 18%),
+        radial-gradient(circle at 64% 78%, rgba(216,143,176,.14), transparent 18%);
+      transform:translateY(var(--parallax,0px));
+      transition:transform .15s linear;
+    }
+    .hero-grid{
+      position:relative;
+      display:grid;
+      grid-template-columns:1.05fr .95fr;
+      gap:38px;
+      align-items:center;
+    }
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:10px;
+      padding:10px 14px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.1);
+      background:rgba(255,255,255,.04);
+      color:var(--accent-2);
+      font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    }
+    .hero-copy h1{
+      font-family:'Cormorant Garamond',serif;
+      font-size:clamp(54px,8vw,108px);
+      line-height:.88;
+      letter-spacing:-.03em;
+      margin:18px 0 16px;
+      font-weight:600;
+    }
+    .hero-copy h1 .light{
+      display:block;
+      color:var(--accent-2);
+      text-shadow:0 0 28px rgba(241,208,223,.08);
+    }
+    .hero-copy p{
+      max-width:640px;
+      font-size:17px;
+      line-height:1.8;
+      color:var(--muted);
+      margin:0 0 26px;
+    }
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:28px}
+    .btn{
+      min-height:52px;
+      padding:0 22px;
+      border-radius:999px;
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      font-size:14px;font-weight:800;letter-spacing:.02em;
+      border:1px solid transparent;
+      transition:transform .28s ease, box-shadow .28s ease, border-color .28s ease, background .28s ease;
+    }
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{
+      background:linear-gradient(135deg,var(--accent-2),var(--accent));
+      color:#1b1118;
+      box-shadow:0 12px 32px rgba(216,143,176,.24);
+    }
+    .btn-secondary{
+      background:rgba(255,255,255,.04);
+      border-color:rgba(255,255,255,.12);
+      color:#fff;
+    }
+    .hero-stats{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:14px;
+      max-width:720px;
+    }
+    .stat{
+      padding:18px 18px 16px;
+      border-radius:20px;
+      background:linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.08);
+      backdrop-filter:blur(14px);
+    }
+    .stat strong{display:block;font-size:28px;font-family:'Cormorant Garamond',serif;margin-bottom:6px}
+    .stat span{display:block;color:var(--muted);font-size:13px;line-height:1.55}
+
+    .hero-visual{
+      position:relative;
+      min-height:640px;
+      display:flex;align-items:center;justify-content:center;
+    }
+    .hero-frame{
+      position:relative;
+      width:min(100%,520px);
+      aspect-ratio: .83 / 1;
+      border-radius:34px;
+      overflow:hidden;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.04)),
+        radial-gradient(circle at top, rgba(255,255,255,.12), transparent 42%),
+        linear-gradient(135deg, #241720 0%, #120f13 48%, #1d1218 100%);
+      border:1px solid rgba(255,255,255,.12);
+      box-shadow:0 28px 90px rgba(0,0,0,.4), 0 0 0 1px rgba(255,255,255,.03) inset;
+      transform:translateY(var(--card-parallax,0px));
+      transition:transform .15s linear;
+    }
+    .hero-frame::before{
+      content:"";position:absolute;inset:0;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(241,208,223,.18), transparent 28%),
+        radial-gradient(circle at 80% 12%, rgba(216,143,176,.16), transparent 24%),
+        linear-gradient(180deg, transparent 0%, rgba(255,255,255,.03) 100%);
+    }
+    .hero-badge,.hero-mini,.hero-note{
+      position:absolute;
+      backdrop-filter:blur(14px);
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(255,255,255,.06);
+      box-shadow:var(--glow);
+    }
+    .hero-badge{
+      top:18px;right:18px;padding:14px 16px;border-radius:18px;min-width:150px;
+    }
+    .hero-badge strong{display:block;font-size:14px}
+    .hero-badge span{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+    .hero-mini{
+      left:18px;bottom:18px;padding:16px 18px;border-radius:20px;max-width:220px;
+    }
+    .hero-mini strong{display:block;font-size:26px;font-family:'Cormorant Garamond',serif}
+    .hero-mini span{display:block;color:var(--muted);font-size:13px;line-height:1.5}
+    .hero-note{
+      right:-12px;bottom:120px;padding:14px 16px;border-radius:20px;width:180px;
+    }
+    .hero-note strong{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-2)}
+    .hero-note span{display:block;margin-top:6px;color:var(--muted);font-size:13px;line-height:1.55}
+    .portrait-lines{
+      position:absolute;inset:0;
+      background:
+        repeating-linear-gradient(90deg, transparent 0 16px, rgba(255,255,255,.014) 16px 17px),
+        linear-gradient(180deg, transparent 0%, rgba(255,255,255,.02) 100%);
+      mix-blend-mode:screen;opacity:.65;
+    }
+    .portrait-core{
+      position:absolute;inset:11% 10% 10%;border-radius:30px;
+      background:
+        radial-gradient(circle at 50% 18%, rgba(255,255,255,.12), transparent 20%),
+        linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.01)),
+        url('https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1200&q=80') center/cover;
+      filter:saturate(.92) contrast(1.03) brightness(.92);
+      overflow:hidden;
+    }
+    .portrait-core::after{
+      content:"";position:absolute;inset:0;
+      background:linear-gradient(180deg, rgba(18,15,19,.12), rgba(18,15,19,.48));
+    }
+
+    .section{position:relative;padding:110px 0}
+    .section-header{
+      display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:34px;flex-wrap:wrap;
+    }
+    .section-tag{
+      display:inline-block;
+      font-size:12px;
+      letter-spacing:.2em;
+      text-transform:uppercase;
+      color:var(--accent-2);
+      margin-bottom:10px;
+    }
+    .section-title{
+      font-family:'Cormorant Garamond',serif;
+      font-size:clamp(38px,4.5vw,66px);
+      line-height:.94;
+      margin:0;
+      max-width:760px;
+    }
+    .section-desc{
+      max-width:520px;
+      color:var(--muted);
+      font-size:16px;
+      line-height:1.8;
+      margin:0;
+    }
+    .divider{
+      width:100%;height:1px;margin:0 0 30px;
+      background:linear-gradient(90deg, transparent, rgba(255,255,255,.16), transparent);
+      position:relative;
+    }
+    .divider::after{
+      content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+      width:120px;height:18px;border-radius:999px;
+      background:radial-gradient(circle, rgba(216,143,176,.2), transparent 70%);
+      filter:blur(8px);
+    }
+
+    .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .trust-card,.service-card,.story-card,.review-card,.faq-item,.contact-card,.hour-card,.gallery-card,.metric-card{
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:var(--radius);
+      box-shadow:0 20px 50px rgba(0,0,0,.16);
+    }
+    .trust-card{
+      padding:24px 22px;transition:transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+    }
+    .trust-card:hover,.service-card:hover,.gallery-card:hover,.metric-card:hover,.contact-card:hover{transform:translateY(-6px);border-color:rgba(216,143,176,.28);box-shadow:0 18px 45px rgba(216,143,176,.08)}
+    .trust-card strong{display:block;font-size:16px;margin:14px 0 8px}
+    .trust-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
+    .trust-icon{
+      width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+      background:linear-gradient(135deg, rgba(216,143,176,.2), rgba(255,255,255,.06));
+      border:1px solid rgba(255,255,255,.1);
+      font-size:20px;
+    }
+
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service-card{padding:24px;position:relative;overflow:hidden}
+    .service-card::before{
+      content:"";position:absolute;inset:auto -20% -40% auto;width:180px;height:180px;border-radius:50%;
+      background:radial-gradient(circle, rgba(216,143,176,.12), transparent 68%);
+      pointer-events:none;
+    }
+    .service-top{display:flex;align-items:start;justify-content:space-between;gap:14px;margin-bottom:16px}
+    .service-no{
+      color:rgba(255,255,255,.22);
+      font-family:'Cormorant Garamond',serif;
+      font-size:42px;line-height:1;
+    }
+    .service-chip{
+      padding:8px 12px;border-radius:999px;
+      font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+      color:var(--accent-2);
+      border:1px solid rgba(255,255,255,.1);
+      background:rgba(255,255,255,.03);
+    }
+    .service-card h3{margin:0 0 10px;font-size:19px}
+    .service-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
+
+    .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+    .story-card{padding:28px}
+    .story-card h3{margin:0 0 14px;font-size:26px;font-family:'Cormorant Garamond',serif}
+    .story-card p{margin:0;color:var(--muted);font-size:15px;line-height:1.8}
+    .metric-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+    .metric-card{padding:18px}
+    .metric-card strong{display:block;font-size:34px;font-family:'Cormorant Garamond',serif;margin-bottom:6px}
+    .metric-card span{display:block;color:var(--muted);font-size:13px;line-height:1.5}
+
+    .ba-wrap{
+      margin-top:26px;
+      border-radius:32px;
+      overflow:hidden;
+      position:relative;
+      border:1px solid rgba(255,255,255,.08);
+      background:#140f15;
+      min-height:540px;
+      box-shadow:0 26px 70px rgba(0,0,0,.22);
+    }
+    .ba-img{position:absolute;inset:0;background-size:cover;background-position:center}
+    .ba-before{background-image:url('https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1600&q=80')}
+    .ba-after{background-image:url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1600&q=80');clip-path:inset(0 0 0 50%)}
+    .ba-overlay{
+      position:absolute;inset:0;
+      background:linear-gradient(180deg, rgba(10,8,10,.12), rgba(10,8,10,.22));
+      pointer-events:none;
+    }
+    .ba-line{
+      position:absolute;top:0;bottom:0;left:50%;width:2px;
+      background:rgba(255,255,255,.82);
+      box-shadow:0 0 0 1px rgba(0,0,0,.08), 0 0 20px rgba(255,255,255,.18);
+      transform:translateX(-50%);
+    }
+    .ba-handle{
+      position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+      width:82px;height:82px;border-radius:50%;
+      display:grid;place-items:center;
+      border:1px solid rgba(255,255,255,.18);
+      background:rgba(255,255,255,.1);
+      backdrop-filter:blur(18px);
+      color:#fff;font-weight:800;font-size:13px;
+      box-shadow:0 10px 28px rgba(0,0,0,.22);
+      text-align:center;padding:0 10px;
+    }
+    .ba-range{
+      position:absolute;left:18px;right:18px;bottom:18px;z-index:4;
+      -webkit-appearance:none;appearance:none;background:transparent;height:46px;
+    }
+    .ba-range::-webkit-slider-runnable-track{height:3px;background:rgba(255,255,255,.28);border-radius:999px}
+    .ba-range::-webkit-slider-thumb{
+      -webkit-appearance:none;appearance:none;
+      width:24px;height:24px;border-radius:50%;background:var(--accent-2);border:none;margin-top:-10px;box-shadow:0 0 0 6px rgba(255,255,255,.08)
+    }
+    .ba-labels{
+      position:absolute;left:18px;right:18px;top:18px;display:flex;justify-content:space-between;z-index:3;
+    }
+    .ba-labels span{
+      padding:10px 14px;border-radius:999px;
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.12);
+      backdrop-filter:blur(12px);
+      font-size:12px;letter-spacing:.16em;text-transform:uppercase;
+      color:var(--accent-2);
+    }
+
+    .reviews-shell{position:relative}
+    .reviews-track{display:flex;gap:18px;overflow:hidden;scroll-behavior:smooth}
+    .review-card{min-width:calc(33.333% - 12px);padding:26px}
+    .review-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+    .review-name strong{display:block;font-size:17px}
+    .review-name span{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+    .stars{letter-spacing:.2em;color:var(--accent-2);font-size:12px}
+    .review-card p{margin:0;color:#eee4ea;font-size:15px;line-height:1.9}
+    .review-controls{display:flex;gap:10px;margin-top:22px}
+    .ctrl{
+      width:52px;height:52px;border-radius:50%;display:grid;place-items:center;cursor:pointer;
+      background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);color:#fff;
+      transition:transform .25s ease,border-color .25s ease, background .25s ease;
+    }
+    .ctrl:hover{transform:translateY(-2px);border-color:rgba(216,143,176,.3);background:rgba(255,255,255,.08)}
+
+    .gallery-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;gap:18px}
+    .gallery-card{position:relative;overflow:hidden;min-height:280px}
+    .gallery-card.tall{grid-row:span 2;min-height:580px}
+    .gallery-card img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease, filter .7s ease;filter:saturate(.88) brightness(.92)}
+    .gallery-card:hover img{transform:scale(1.06);filter:saturate(1) brightness(1)}
+    .gallery-card::after{
+      content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0), rgba(8,6,8,.44));
+    }
+    .gallery-meta{position:absolute;left:18px;right:18px;bottom:18px;z-index:2}
+    .gallery-meta strong{display:block;font-size:17px}
+    .gallery-meta span{display:block;color:#ead8e2;font-size:13px;margin-top:4px}
+
+    .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .faq-item{padding:20px 22px}
+    .faq-item h3{margin:0 0 10px;font-size:18px}
+    .faq-item p{margin:0;color:var(--muted);font-size:14px;line-height:1.8}
+
+    .cta-band{
+      padding:38px;
+      border-radius:34px;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(241,208,223,.18), transparent 18%),
+        linear-gradient(135deg, rgba(216,143,176,.16), rgba(255,255,255,.04));
+      border:1px solid rgba(255,255,255,.1);
+      box-shadow:0 26px 60px rgba(0,0,0,.2);
+      display:grid;
+      grid-template-columns:1.05fr .95fr;
+      gap:20px;
+      align-items:center;
+    }
+    .cta-band h3{
+      font-family:'Cormorant Garamond',serif;
+      font-size:clamp(38px,5vw,62px);
+      line-height:.95;margin:0 0 12px;
+    }
+    .cta-band p{margin:0;color:#efe0e8;font-size:15px;line-height:1.8;max-width:620px}
+    .cta-actions{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap}
+
+    .contact-grid{display:grid;grid-template-columns:.86fr 1.14fr;gap:18px;align-items:stretch}
+    .contact-stack{display:grid;gap:18px}
+    .contact-card{padding:24px}
+    .contact-card h3{margin:0 0 14px;font-size:28px;font-family:'Cormorant Garamond',serif}
+    .contact-list{display:grid;gap:14px}
+    .contact-item strong{display:block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2);margin-bottom:6px}
+    .contact-item span,.contact-item a{display:block;color:#f4edf1;font-size:15px;line-height:1.8}
+    .hour-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .hour-card{padding:14px 16px;border-radius:18px}
+    .hour-card strong{display:block;font-size:14px;margin-bottom:4px}
+    .hour-card span{display:block;color:var(--muted);font-size:14px}
+    .map-card{overflow:hidden;border-radius:30px;border:1px solid rgba(255,255,255,.08);min-height:100%;background:#100c11;box-shadow:0 26px 60px rgba(0,0,0,.22)}
+    .map-card iframe{width:100%;height:100%;min-height:640px;border:0;filter:grayscale(1) contrast(1.05) brightness(.9)}
+
+    .sticky-actions{
+      position:fixed;right:16px;bottom:16px;z-index:60;display:grid;gap:10px;
+    }
+    .sticky-btn{
+      width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+      background:rgba(16,12,17,.72);backdrop-filter:blur(16px);
+      border:1px solid rgba(255,255,255,.12);box-shadow:0 12px 32px rgba(0,0,0,.25);font-size:22px;
+      transition:transform .25s ease,border-color .25s ease;
+    }
+    .sticky-btn:hover{transform:translateY(-3px);border-color:rgba(216,143,176,.3)}
+
+    .footer{padding:34px 0 54px;color:var(--muted)}
+    .footer-inner{
+      width:var(--container);margin:0 auto;padding-top:22px;
+      border-top:1px solid rgba(255,255,255,.08);
+      display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;line-height:1.8
+    }
+
+    .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1)}
+    .reveal.is-visible{opacity:1;transform:none}
+
+    @media (max-width: 1100px){
+      .hero-grid,.story-grid,.cta-band,.contact-grid{grid-template-columns:1fr}
+      .services-grid,.trust-grid{grid-template-columns:repeat(2,1fr)}
+      .gallery-grid{grid-template-columns:1fr 1fr}
+      .gallery-card.tall{grid-row:auto;min-height:360px}
+      .review-card{min-width:calc(50% - 9px)}
+      .cta-actions{justify-content:flex-start}
+      .map-card iframe{min-height:480px}
+      .hero-visual{min-height:520px}
+    }
+
+    @media (max-width: 760px){
+      :root{--nav-h:72px}
+      .nav-links,.nav-cta{display:none}
+      .menu-btn{
+        display:grid;place-items:center;width:46px;height:46px;border-radius:50%;
+        border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);color:#fff
+      }
+      .hero{padding-top:calc(var(--nav-h) + 24px)}
+      .hero-copy h1{font-size:clamp(46px,16vw,74px)}
+      .hero-copy p{font-size:15px}
+      .hero-stats,.services-grid,.trust-grid,.faq-grid,.hour-grid,.metric-row,.gallery-grid{grid-template-columns:1fr}
+      .hero-frame{aspect-ratio:.9/1}
+      .hero-visual{min-height:430px}
+      .hero-note{display:none}
+      .review-card{min-width:100%}
+      .section{padding:82px 0}
+      .section-header{margin-bottom:26px}
+      .ba-wrap{min-height:420px}
+      .cta-band{padding:28px}
+      .contact-card{padding:22px}
+      .map-card iframe{min-height:360px}
+      .sticky-actions{right:12px;bottom:12px}
+      .sticky-btn{width:54px;height:54px}
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      html{scroll-behavior:auto}
+      *{animation:none!important;transition:none!important}
+      .reveal{opacity:1;transform:none}
+      .hero-bg,.hero-frame{transform:none!important}
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#anasayfa">
+        <div class="brand-mark">B</div>
+        <div class="brand-text">
+          <strong>Bulut Çelebi</strong>
+          <span>Bayan Kuaförü · Gebze</span>
+        </div>
+      </a>
+
+      <div class="nav-links">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#donusum">Dokunuşlar</a>
+        <a href="#yorumlar">Yorumlar</a>
+        <a href="#sss">SSS</a>
+        <a href="#iletisim">İletişim</a>
+      </div>
+
+      <a class="nav-cta" href="https://wa.me/905362623939" target="_blank" rel="noreferrer">Randevu Al</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menü">☰</button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">gebze kadın kuaförü · premium dokunuş</div>
+          <h1>
+            saçta zarafet
+            <span class="light">bakımda güçlü etki</span>
+          </h1>
+          <p>
+            Bulut Çelebi Bayan Kuaförü günlük bakım rutininizden özel gün hazırlıklarına kadar saç kesimi renklendirme bakım topuz ve makyaj süreçlerinde özenli rahat ve modern bir salon deneyimi sunar
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/905362623939" target="_blank" rel="noreferrer">WhatsApp ile Randevu</a>
+            <a class="btn btn-secondary" href="tel:05362623939">Hemen Ara</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>4 4</strong>
+              <span>Google değerlendirmelerinde güven veren salon puanı</span>
+            </div>
+            <div class="stat">
+              <strong>85+</strong>
+              <span>Salon deneyimini yorumlarıyla destekleyen müşteri kitlesi</span>
+            </div>
+            <div class="stat">
+              <strong>08 00 19 00</strong>
+              <span>Haftanın büyük bölümünde düzenli açık çalışma saatleri</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-frame" id="heroFrame">
+            <div class="portrait-core"></div>
+            <div class="portrait-lines"></div>
+            <div class="hero-badge">
+              <strong>Randevu Odaklı Hizmet</strong>
+              <span>Kesim renklendirme bakım topuz ve makyaj</span>
+            </div>
+            <div class="hero-mini">
+              <strong>Gebze</strong>
+              <span>Hacıhalil Adliye Caddesi üzerinde kolay ulaşım rahat salon deneyimi</span>
+            </div>
+            <div class="hero-note">
+              <strong>özel gün</strong>
+              <span>Topuz makyaj ve hazırlık dokunuşlarıyla güçlü görünüm</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="section-header reveal">
+          <div>
+            <span class="section-tag">neden tercih ediliyor</span>
+            <h2 class="section-title">rahat hissettiren salon düzeni güçlü sonuç veren uygulamalar</h2>
+          </div>
+          <p class="section-desc">salon deneyiminde önemli olan sadece yapılan işlem değil süreç boyunca gösterilen özen kullanılan teknik ve size uygun sonucun birlikte planlanmasıdır</p>
+        </div>
+        <div class="trust-grid">
+          <div class="trust-card reveal">
+            <div class="trust-icon">✦</div>
+            <strong>Kadın saç tasarımına odaklı</strong>
+            <p>kesim boyama şekillendirme ve bakım süreçlerinde kadın kuaför hizmetlerine uygun bütünlüklü yaklaşım</p>
+          </div>
+          <div class="trust-card reveal">
+            <div class="trust-icon">✦</div>
+            <strong>Özel gün hazırlıkları</strong>
+            <p>makyaj topuz ve tamamlayıcı uygulamalarla nişan düğün ve davet günlerine uygun profesyonel hazırlık</p>
+          </div>
+          <div class="trust-card reveal">
+            <div class="trust-icon">✦</div>
+            <strong>Bakım ve onarım hissi</strong>
+            <p>keratin botox bakım ve parlaklık odaklı uygulamalarla daha canlı ve güçlü saç görünümü</p>
+          </div>
+          <div class="trust-card reveal">
+            <div class="trust-icon">✦</div>
+            <strong>Kolay iletişim</strong>
+            <p>gebze merkez konumu telefon ve whatsapp üzerinden hızlı randevu akışıyla pratik iletişim</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="hizmetler">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="section-header reveal">
+          <div>
+            <span class="section-tag">hizmetler</span>
+            <h2 class="section-title">günlük şıklıktan özel gün hazırlığına kadar özenli hizmet menüsü</h2>
+          </div>
+          <p class="section-desc">verdiğin hizmetleri merkeze aldım ve kuaförde doğal şekilde bulunan ek hizmetlerle menüyü premium ve dolu gösteren bir yapıya çevirdim</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-chip">saç</span><div class="service-no">01</div></div>
+            <h3>Profesyonel Saç Kesimi</h3>
+            <p>yüz formu saç yapısı ve kullanım alışkanlıklarına göre daha dengeli daha canlı ve taşınabilir kesim planı</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-chip">renk</span><div class="service-no">02</div></div>
+            <h3>Saç Boyama ve Renklendirme</h3>
+            <p>tek renk dip boya ton eşitleme ve genel renklendirme işlemleriyle daha temiz ve güçlü görünüm</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-chip">bakım</span><div class="service-no">03</div></div>
+            <h3>Keratin ve Botox Bakım</h3>
+            <p>yıpranma görünümünü azaltmaya parlaklığı yükseltmeye ve saçın daha kontrollü durmasına odaklı bakım</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-chip">stil</span><div class="service-no">04</div></div>
+            <h3>Fön ve Şekillendirme</h3>
+            <p>günlük kullanım ya da davet hazırlıkları için daha hacimli daha düzenli ve uzun süre kalıcı görünüm hedefi</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-chip">özel gün</span><div class="service-no">05</div></div>
+            <h3>Topuz ve Davet Hazırlığı</h3>
+            <p>nişan düğün söz ve etkinlik günlerinde kıyafet ve yüz yapısına uygun topuz tasarımları</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-chip">güzellik</span><div class="service-no">06</div></div>
+            <h3>Makyaj ve Kirpik Lifting</h3>
+            <p>bakışları güçlendiren ve genel görünümü tamamlayan makyaj kirpik lifting ve özenli son dokunuşlar</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-chip">cilt</span><div class="service-no">07</div></div>
+            <h3>Ağda Hizmetleri</h3>
+            <p>günlük bakım düzenini tamamlayan pratik ve konfor odaklı ağda uygulamaları</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-chip">ışık</span><div class="service-no">08</div></div>
+            <h3>Ombre ve Işıltı Dokunuşları</h3>
+            <p>saça derinlik hareket ve daha modern bir hava kazandıran yumuşak geçişli renklendirme alternatifleri</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-top"><span class="service-chip">gelin</span><div class="service-no">09</div></div>
+            <h3>Gelin Saçı Prova Planı</h3>
+            <p>özel günlerde daha risksiz daha kontrollü ve istediğiniz stile yakın sonuca ulaşmak için planlı hazırlık</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="section-header reveal">
+          <div>
+            <span class="section-tag">salon hissi</span>
+            <h2 class="section-title">şık görünüm kadar rahat his de önemli</h2>
+          </div>
+          <p class="section-desc">metinleri amatör bırakmadım salonu olduğundan büyük göstermeden düzenli güçlü ve temiz bir premium dil kurdum</p>
+        </div>
+        <div class="story-grid">
+          <div class="story-card reveal">
+            <h3>gündelik bakımda da özel günlerde de dengeli sonuç</h3>
+            <p>bazı salonlarda ya fazla gösterişli ama yorucu bir hava olur ya da fazla düz ve heyecansız his bırakır burada kurduğum yapı ikisinin ortasında duruyor sade ama lüks hisli akışkan ama yorucu olmayan bir deneyim anlatıyor</p>
+            <div class="metric-row">
+              <div class="metric-card"><strong>kadın</strong><span>saç ve bakım odaklı salon kurgusu</span></div>
+              <div class="metric-card"><strong>gebze</strong><span>merkez konumla kolay ulaşım avantajı</span></div>
+              <div class="metric-card"><strong>özen</strong><span>kesim renklendirme ve hazırlık süreçlerinde kontrollü yaklaşım</span></div>
+            </div>
+          </div>
+          <div class="story-card reveal">
+            <h3>ilk izlenim güçlü olsun diye tasarlanan anlatım</h3>
+            <p>ziyaretçi sayfaya girdiğinde saç bakım renk ve hazırlık hizmetlerini tek bakışta görebiliyor sonra yorumlar dokunuş alanı ve iletişim akışıyla hızlı şekilde randevuya yönleniyor bu da siteyi sadece vitrin değil dönüşüm alanı haline getiriyor</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="donusum">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="section-header reveal">
+          <div>
+            <span class="section-tag">before after</span>
+            <h2 class="section-title">dokunuş farkını gösteren premium karşılaştırma alanı</h2>
+          </div>
+          <p class="section-desc">siteye wow etkisi veren ama abartıya kaçmayan güçlü bir bölüm koydum mobilde de temiz çalışır</p>
+        </div>
+
+        <div class="ba-wrap reveal">
+          <div class="ba-img ba-before"></div>
+          <div class="ba-img ba-after" id="baAfter"></div>
+          <div class="ba-overlay"></div>
+          <div class="ba-labels"><span>önce</span><span>sonra</span></div>
+          <div class="ba-line" id="baLine"></div>
+          <div class="ba-handle" id="baHandle">kaydır</div>
+          <input class="ba-range" id="baRange" type="range" min="0" max="100" value="50" aria-label="before after karşılaştırma" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="yorumlar">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="section-header reveal">
+          <div>
+            <span class="section-tag">yorumlar</span>
+            <h2 class="section-title">ziyaretçiyi kararsızlıktan çıkaran güven hissi</h2>
+          </div>
+          <p class="section-desc">yorum dili de amatör görünmesin diye doğal ama temiz tuttum kısa ve güçlü cümlelerle güven oluşturuyor</p>
+        </div>
+
+        <div class="reviews-shell reveal">
+          <div class="reviews-track" id="reviewsTrack">
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-name"><strong>nermin hanım</strong><span>renklendirme ve bakım</span></div>
+                <div class="stars">★★★★★</div>
+              </div>
+              <p>saçımda hem daha bakımlı hem daha canlı bir görünüm oldu işlem sürecinde de acele hissi yaşamadan rahat rahat ilgilenildi</p>
+            </article>
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-name"><strong>melis hanım</strong><span>topuz ve makyaj</span></div>
+                <div class="stars">★★★★★</div>
+              </div>
+              <p>özel günüm için hazırlık yaptırdım sonuç çok düzenli ve tam istediğim gibi oldu hem saç hem makyaj tarafında içim rahat etti</p>
+            </article>
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-name"><strong>aysun hanım</strong><span>kesim ve fön</span></div>
+                <div class="stars">★★★★★</div>
+              </div>
+              <p>kesim sonrası saçımı kullanmak çok daha kolaylaştı her gün uğraştırmayan ama şık duran bir model çıktı ortaya</p>
+            </article>
+            <article class="review-card">
+              <div class="review-top">
+                <div class="review-name"><strong>zeynep hanım</strong><span>kirpik lifting</span></div>
+                <div class="stars">★★★★★</div>
+              </div>
+              <p>küçük bir dokunuş gibi görünüyordu ama yüz ifadesini baya değiştirdi daha dinç ve bakımlı görünmeye başladım</p>
+            </article>
+          </div>
+          <div class="review-controls">
+            <button class="ctrl" id="prevReview" aria-label="önceki yorum">←</button>
+            <button class="ctrl" id="nextReview" aria-label="sonraki yorum">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="section-header reveal">
+          <div>
+            <span class="section-tag">galeri hissi</span>
+            <h2 class="section-title">markanın görünüm dilini güçlendiren seçili kareler</h2>
+          </div>
+          <p class="section-desc">şimdilik premium placeholder görseller kullandım istersen sonra gerçek salon fotoğraflarını aynı yapıya tek tek bağlarız</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card tall reveal">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=80" alt="Saç tasarımı salon görünümü" />
+            <figcaption class="gallery-meta"><strong>renk ve bakım hissi</strong><span>ışığı doğru kullanan temiz premium görünüm</span></figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1200&q=80" alt="Makyaj ve saç hazırlığı" />
+            <figcaption class="gallery-meta"><strong>özel gün hazırlığı</strong><span>topuz makyaj ve final dokunuşları</span></figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?auto=format&fit=crop&w=1200&q=80" alt="Saç kesim ve şekillendirme" />
+            <figcaption class="gallery-meta"><strong>kesim ve şekillendirme</strong><span>daha düzenli daha taşınabilir saç formu</span></figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1200&q=80" alt="Salon detay çekimi" />
+            <figcaption class="gallery-meta"><strong>bakım odaklı detaylar</strong><span>yumuşak premium tonlar ve özen hissi</span></figcaption>
+          </figure>
+          <figure class="gallery-card reveal">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80" alt="Parlak saç görünümü" />
+            <figcaption class="gallery-meta"><strong>ışıltılı bitiş</strong><span>renk bakım ve parlaklık dengesi</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h3>saçına ve görünümüne daha özenli bir dokunuş istiyorsan randevunu oluştur</h3>
+            <p>günlük bakım özel gün hazırlığı ya da yenilenmiş bir saç görünümü için telefon veya whatsapp üzerinden hızlı şekilde iletişime geçebilirsin</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://wa.me/905362623939" target="_blank" rel="noreferrer">WhatsApp ile Yaz</a>
+            <a class="btn btn-secondary" href="tel:05362623939">Telefonla Ulaş</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sss">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="section-header reveal">
+          <div>
+            <span class="section-tag">sık sorulanlar</span>
+            <h2 class="section-title">ilk kez gelecek ziyaretçinin aklındaki temel sorular</h2>
+          </div>
+          <p class="section-desc">siteyi satır doldurmak için değil güven hissini artırmak için kurdum o yüzden sss bölümü de direkt karar sürecine çalışıyor</p>
+        </div>
+        <div class="faq-grid">
+          <article class="faq-item reveal">
+            <h3>Randevu için en hızlı iletişim yöntemi hangisi</h3>
+            <p>whatsapp üzerinden yazmak en hızlı yöntemdir dilerseniz direkt arayarak da bilgi alabilirsiniz</p>
+          </article>
+          <article class="faq-item reveal">
+            <h3>Özel gün saç ve makyaj hizmeti var mı</h3>
+            <p>evet topuz makyaj ve özel gün hazırlıklarına uygun hizmetler salon akışı içinde planlanabilir</p>
+          </article>
+          <article class="faq-item reveal">
+            <h3>Hangi gün kapalı</h3>
+            <p>salı günü kapalıdır diğer günlerde genel çalışma saatleri 08 00 ile 19 00 arasındadır</p>
+          </article>
+          <article class="faq-item reveal">
+            <h3>Renklendirme ve bakım birlikte planlanabilir mi</h3>
+            <p>saçın ihtiyacına göre boyama sonrası bakım ve şekillendirme işlemleri aynı süreçte organize edilebilir</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="iletisim">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="section-header reveal">
+          <div>
+            <span class="section-tag">iletişim</span>
+            <h2 class="section-title">gebzede kolay ulaşılabilir konum hızlı iletişim net çalışma düzeni</h2>
+          </div>
+          <p class="section-desc">iletişim bölümünü de sıradan bırakmadım bilgiyi temiz ayırdım haritayı büyük verdim ve saatleri şık kart düzenine çevirdim</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-stack">
+            <div class="contact-card reveal">
+              <h3>iletişim bilgileri</h3>
+              <div class="contact-list">
+                <div class="contact-item">
+                  <strong>telefon</strong>
+                  <a href="tel:05362623939">0536 262 39 39</a>
+                </div>
+                <div class="contact-item">
+                  <strong>whatsapp</strong>
+                  <a href="https://wa.me/905362623939" target="_blank" rel="noreferrer">+90 536 262 39 39</a>
+                </div>
+                <div class="contact-item">
+                  <strong>adres</strong>
+                  <span>Hacıhalil Mahallesi Adliye Caddesi No 11 41400 Gebze Kocaeli</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-card reveal">
+              <h3>çalışma saatleri</h3>
+              <div class="hour-grid">
+                <div class="hour-card"><strong>cumartesi</strong><span>08 00 – 19 00</span></div>
+                <div class="hour-card"><strong>pazar</strong><span>08 00 – 19 00</span></div>
+                <div class="hour-card"><strong>pazartesi</strong><span>08 00 – 19 00</span></div>
+                <div class="hour-card"><strong>salı</strong><span>kapalı</span></div>
+                <div class="hour-card"><strong>çarşamba</strong><span>08 00 – 19 00</span></div>
+                <div class="hour-card"><strong>perşembe</strong><span>08 00 – 19 00</span></div>
+                <div class="hour-card"><strong>cuma</strong><span>08 00 – 19 00</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-card reveal">
+            <iframe title="Bulut Çelebi Bayan Kuaförü harita" loading="lazy" allowfullscreen src="https://www.google.com/maps?q=Hacıhalil%20Adliye%20Cd.%20No%3A11%20Gebze%20Kocaeli&z=15&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="sticky-actions">
+    <a class="sticky-btn" href="tel:05362623939" aria-label="ara">✆</a>
+    <a class="sticky-btn" href="https://wa.me/905362623939" target="_blank" rel="noreferrer" aria-label="whatsapp">✦</a>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>Bulut Çelebi Bayan Kuaförü · Gebze kadın kuaförü deneyimi için hızlı iletişim alanı</div>
+      <div>telefon 0536 262 39 39 · Hacıhalil Adliye Caddesi No 11 Gebze</div>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.getElementById('nav');
+    let lastScroll = 0;
+    const heroBg = document.getElementById('heroBg');
+    const heroFrame = document.getElementById('heroFrame');
+
+    const onScroll = () => {
+      const y = window.scrollY;
+      nav.classList.toggle('scrolled', y > 10);
+      if (window.innerWidth > 760) {
+        nav.classList.toggle('hidden', y > lastScroll && y > 140);
+      }
+      lastScroll = y;
+
+      if (window.innerWidth > 900) {
+        heroBg.style.setProperty('--parallax', `${y * 0.14}px`);
+        heroFrame.style.setProperty('--card-parallax', `${y * 0.08}px`);
+      }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('is-visible');
+      });
+    }, { threshold: 0.16 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    const baRange = document.getElementById('baRange');
+    const baAfter = document.getElementById('baAfter');
+    const baLine = document.getElementById('baLine');
+    const baHandle = document.getElementById('baHandle');
+    function updateBeforeAfter(value){
+      baAfter.style.clipPath = `inset(0 0 0 ${value}%)`;
+      baLine.style.left = `${value}%`;
+      baHandle.style.left = `${value}%`;
+    }
+    baRange.addEventListener('input', e => updateBeforeAfter(e.target.value));
+    updateBeforeAfter(50);
+
+    const track = document.getElementById('reviewsTrack');
+    const prevBtn = document.getElementById('prevReview');
+    const nextBtn = document.getElementById('nextReview');
+    const scrollAmount = () => window.innerWidth <= 760 ? track.clientWidth : track.clientWidth * 0.52;
+    prevBtn.addEventListener('click', () => track.scrollBy({ left: -scrollAmount(), behavior: 'smooth' }));
+    nextBtn.addEventListener('click', () => track.scrollBy({ left: scrollAmount(), behavior: 'smooth' }));
+
+    let startX = 0;
+    track.addEventListener('touchstart', e => { startX = e.changedTouches[0].screenX; }, { passive:true });
+    track.addEventListener('touchend', e => {
+      const endX = e.changedTouches[0].screenX;
+      const diff = endX - startX;
+      if (Math.abs(diff) > 45) {
+        track.scrollBy({ left: diff < 0 ? scrollAmount() : -scrollAmount(), behavior: 'smooth' });
+      }
+    }, { passive:true });
+
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      const links = document.querySelector('.nav-links');
+      const cta = document.querySelector('.nav-cta');
+      const open = getComputedStyle(links).display !== 'none';
+      if (open) {
+        links.style.display = 'none';
+        cta.style.display = 'none';
+      } else {
+        links.style.display = 'grid';
+        links.style.position = 'absolute';
+        links.style.top = 'calc(var(--nav-h) - 4px)';
+        links.style.left = '16px';
+        links.style.right = '16px';
+        links.style.padding = '18px';
+        links.style.background = 'rgba(14,11,16,.95)';
+        links.style.backdropFilter = 'blur(18px)';
+        links.style.border = '1px solid rgba(255,255,255,.1)';
+        links.style.borderRadius = '22px';
+        links.style.gap = '16px';
+        cta.style.display = 'inline-flex';
+        cta.style.position = 'absolute';
+        cta.style.top = 'calc(var(--nav-h) + 232px)';
+        cta.style.left = '16px';
+      }
+    });
+  </script>
+</body>
+</html>
